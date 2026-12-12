@@ -1,5 +1,7 @@
 # perp-preflight
 
+[![Security: A (100/100) - Skills Directory](https://www.skillsdirectory.com/api/skills/apex-exec-labs-perp-preflight/badge)](https://www.skillsdirectory.com/skills/apex-exec-labs-perp-preflight)
+
 Zero-dependency Python 3.10+ pre-flight diagnostic CLI and **AI Agent Skill (`SKILL.md`)** for **Hyperliquid L1** (Perps, Spot, HIP-3 `growthMode`, `unifiedAccount`) and **Bybit V5** algorithmic trading bots.
 
 - **Single file, pure Python stdlib** (0 `pip install`, 0 external packages).
